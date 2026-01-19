@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --Purple-50: hsl(260, 100%, 95%);
+    --Purple-300: hsl(264, 82%, 80%);
+    --Purple-500: hsl(263, 55%, 52%);
+    --White: hsl(0, 0%, 100%);
+    --Grey-100: hsl(214, 17%, 92%);
+    --Grey-200: hsl(0, 0%, 81%);
+    --Grey-400: hsl(224, 10%, 45%);
+    --Grey-500: hsl(217, 19%, 35%);
+    --Dark-blue: hsl(219, 29%, 14%);
+    --Black: hsl(0, 0%, 7%);
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    background-color: var(--White);
+}
+main{
+    margin: 100px;
+    display: grid;
+    grid-template-columns: (3, 1fr);
+    grid-template-areas: 
+            "DC DC JW KW"
+            "JH PA PA KW"
+    ;
+    grid-gap: 30px;
+
+}
+.DC{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: var(--Purple-500);
+    border-radius: 6px;
+    color: var(--White);
+    box-shadow: 5px 10px 18px #888888;
+    grid-area: DC;
+
+}
+.user{
+    display: flex;
+    font-weight: 600;
+    margin-bottom: 12px;
+
+}
+.DC .user img {
+    border-radius: 100%;
+    border: 3px solid var(--Purple-300);
+    margin-right: 12px;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.DC p{
+    color: var(--Purple-50);
+    font-weight: 500;
+    font-size: 13px;
+}
+h1{
+  font-size: 20px;
+  margin-bottom: 12px;  
+}
+/* JW */
+.JW{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: var(--Grey-500);
+    border-radius: 6px;
+    color: var(--White);
+    box-shadow: 5px 10px 18px #888888;
+    grid-area: JW;
+}
+.JW .user img {
+    border-radius: 100%;
+    border: 3px solid var(--Grey-400);
+    margin-right: 12px;
+}
+.JW .info p {
+    color: var(--grey-200);
+}
+.JW p{
+    color: var(--Grey-100);
+    font-weight: 500;
+    font-size: 13px;
+}
+/* JH */
+.JH{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    color: var(--Grey-500);
+    border-radius: 6px;
+    background-color: var(--White);
+    box-shadow: 5px 10px 18px #888888;
+    grid-area: JH;
+}
+.JH .user img {
+    border-radius: 100%;
+    border: 3px solid var(--Grey-400);
+    margin-right: 12px;
+}
+
+.JH p{
+    color: var(--Grey-400);
+    font-weight: 500;
+    font-size: 13px;
+}
+/* PA */
+.PA{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    color: var(--White);
+    border-radius: 6px;
+    background-color: var(--Dark-blue);
+    box-shadow: 5px 10px 18px #888888;
+    grid-area: PA;
+}
+.PA .user img {
+    border-radius: 100%;
+    border: 3px solid var(--Purple-500);
+    margin-right: 12px;
+}
+.info h1 {
+    color: var(--grey-200);
+}
+.PA p{
+    font-weight: 500;
+    font-size: 13px;
+}
+/* KW */
+.KW{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: var(--White);
+    border-radius: 6px;
+    color: var(--grey-500);
+    box-shadow: 5px 10px 18px #888888;
+    grid-area: KW;
+}
+.KW .user img {
+    border-radius: 100%;
+    margin-right: 12px;
+}
+.kw .info p {
+    color: var(--grey-300);
+}
+.KW p{
+    font-weight: 500;
+    font-size: 13px;
+    color: var(--grey-100);
+}
+@media (max-width:550px) {
+    main{
+        display: flex;
+        flex-direction: column;
+    }
+    
+}
